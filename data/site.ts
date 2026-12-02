@@ -13,7 +13,7 @@ export const profile = {
   location: "Santiago, Chile",
   // Foto: guárdala en la carpeta public/ (por ejemplo public/foto.jpg) y escribe "/foto.jpg".
   // Si lo dejas vacío, se muestran tus iniciales.
-  photo: "",
+  photo: "/foto.jpg",
   // CV: los PDF están en la carpeta public/. Si cambias uno, reemplaza el archivo con el mismo nombre.
   // Deja "" para mostrar "CV disponible pronto".
   cv: { es: "/CV_Montserrat_Munoz_ES.pdf", en: "/CV_Montserrat_Munoz_EN.pdf" },

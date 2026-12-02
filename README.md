@@ -38,5 +38,5 @@ El sitio se despliega automáticamente en Vercel con cada push a la rama `main`.
 ## Contacto
 
 - 📧 Correo: montse.munoz.aguirre@gmail.com
-- 💼 LinkedIn: [Montserrat Muñoz](https://www.linkedin.com/in/montserrat-munoz)
+- 💼 LinkedIn: [Montserrat Muñoz](https://www.linkedin.com/in/montserrat-muñoz-6bb058444)
 - 🐙 GitHub: [imontsedempsey](https://github.com/imontsedempsey)

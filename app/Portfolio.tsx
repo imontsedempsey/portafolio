@@ -218,8 +218,8 @@ export default function Portfolio() {
               <a className="btn" href="#contact">
                 {c.contactMe}
               </a>
-              {profile.cv && (
-                <a className="btn" href={profile.cv} target="_blank" rel="noreferrer">
+              {profile.cv[lang] && (
+                <a className="btn" href={profile.cv[lang]} target="_blank" rel="noreferrer">
                   {c.cvDownload}
                 </a>
               )}
@@ -309,14 +309,10 @@ export default function Portfolio() {
                         {c.code} · {c.linksSoon}
                       </span>
                     )}
-                    {p.demo ? (
+                    {p.demo && (
                       <a href={p.demo} target="_blank" rel="noreferrer">
                         {c.demo} ↗
                       </a>
-                    ) : (
-                      <span className="soon">
-                        {c.demo} · {c.linksSoon}
-                      </span>
                     )}
                   </div>
                 </article>
@@ -371,6 +367,7 @@ export default function Portfolio() {
           <h2>{c.cvTitle}</h2>
           <p className="intro">{c.cvIntro}</p>
           <div className="cv-grid">
+            <div className="cv-col">
             <div className="card">
               <h3>{c.education}</h3>
               <div className="timeline">
@@ -380,10 +377,18 @@ export default function Portfolio() {
                 <span className="period">{c.period}</span>
               </div>
             </div>
+            <div className="card">
+              <h3>{c.activities.title}</h3>
+              <p className="club">
+                <strong>{c.activities.club}</strong>
+              </p>
+              <p className="sub">{c.activities.text}</p>
+            </div>
+            </div>
             <div className="card cv-download">
               <span className="badge">{c.cvSeeking}</span>
-              {profile.cv ? (
-                <a className="btn primary" href={profile.cv} download>
+              {profile.cv[lang] ? (
+                <a className="btn primary" href={profile.cv[lang]} download>
                   ⬇ {c.cvDownload}
                 </a>
               ) : (

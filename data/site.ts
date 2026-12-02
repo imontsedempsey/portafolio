@@ -14,12 +14,12 @@ export const profile = {
   // Foto: guárdala en la carpeta public/ (por ejemplo public/foto.jpg) y escribe "/foto.jpg".
   // Si lo dejas vacío, se muestran tus iniciales.
   photo: "",
-  // CV: guarda tu PDF en public/ (por ejemplo public/cv.pdf) y escribe "/cv.pdf".
-  // Si lo dejas vacío, el botón aparece como "disponible pronto".
-  cv: "",
+  // CV: los PDF están en la carpeta public/. Si cambias uno, reemplaza el archivo con el mismo nombre.
+  // Deja "" para mostrar "CV disponible pronto".
+  cv: { es: "/CV_Montserrat_Munoz_ES.pdf", en: "/CV_Montserrat_Munoz_EN.pdf" },
   links: {
     github: "https://github.com/imontsedempsey",
-    linkedin: "https://www.linkedin.com/in/montserrat-mu%C3%B1oz-6bb058444/",
+    linkedin: "https://www.linkedin.com/in/montserrat-b-munoz/",
   },
 };
 
@@ -35,7 +35,7 @@ export const skills = [
   {
     id: "networks",
     name: { es: "Redes y sistemas", en: "Networks & systems" },
-    items: same(["Cisco Packet Tracer", "Windows Server"]),
+    items: same(["Cisco Packet Tracer", "Windows Server 2022", "Active Directory", "Oracle VirtualBox"]),
   },
   {
     id: "hardware",
@@ -88,7 +88,7 @@ export const projects: {
     id: "kira",
     categories: ["ai", "software"],
     tags: ["Python", "Flask", "ChromaDB", "sentence-transformers", "API de Gemini"],
-    github: "",
+    github: "https://github.com/imontsedempsey/kira-ia",
     demo: "",
     i18n: {
       es: {
@@ -109,7 +109,7 @@ export const projects: {
     id: "red",
     categories: ["networks"],
     tags: ["Cisco Packet Tracer", "Diseño de redes", "Escalabilidad"],
-    github: "",
+    github: "https://github.com/imontsedempsey/redes-via-libre",
     demo: "",
     i18n: {
       es: {
@@ -130,7 +130,7 @@ export const projects: {
     id: "precios",
     categories: ["ai"],
     tags: ["Python", "Machine learning", "Estadística"],
-    github: "",
+    github: "https://github.com/imontsedempsey/prediccion-precios-vivienda-chile",
     demo: "",
     i18n: {
       es: {
@@ -151,7 +151,7 @@ export const projects: {
     id: "pacientes",
     categories: ["software"],
     tags: ["Python", "SQLite", "SQL"],
-    github: "",
+    github: "https://github.com/imontsedempsey/sistema-gestion-pacientes",
     demo: "",
     i18n: {
       es: {
@@ -172,7 +172,7 @@ export const projects: {
     id: "automatas",
     categories: ["theory"],
     tags: ["Autómatas", "AFN / AFD", "Expresiones regulares", "Árboles binarios", "Análisis experimental"],
-    github: "",
+    github: "https://github.com/imontsedempsey/abb-vs-abbm3",
     demo: "",
     i18n: {
       es: {
@@ -207,6 +207,7 @@ type Copy = {
   projectsTitle: string;
   projectsIntro: string;
   filters: Record<"all" | Category, string>;
+  activities: { title: string; club: string; text: string };
   code: string;
   demo: string;
   skillsTitle: string;
@@ -261,6 +262,11 @@ export const copy: Record<Lang, Copy> = {
     projectsTitle: "Proyectos",
     projectsIntro: "Trabajos de mis cursos y proyectos en equipo. Filtra por área:",
     filters: { all: "Todos", ai: "IA y datos", networks: "Redes", software: "Software", theory: "Teoría" },
+    activities: {
+      title: "Actividades extracurriculares",
+      club: "Club de Ciberseguridad BitBastion · Universidad Finis Terrae",
+      text: "Participo en el club de ciberseguridad de mi universidad, donde me sigo formando en seguridad informática.",
+    },
     code: "Código",
     demo: "Demo",
     skillsTitle: "Habilidades",
@@ -313,6 +319,11 @@ export const copy: Record<Lang, Copy> = {
     projectsTitle: "Projects",
     projectsIntro: "Coursework and team projects. Filter by area:",
     filters: { all: "All", ai: "AI & data", networks: "Networks", software: "Software", theory: "Theory" },
+    activities: {
+      title: "Extracurricular activities",
+      club: "BitBastion Cybersecurity Club · Universidad Finis Terrae",
+      text: "I take part in my university's cybersecurity club, where I keep training in information security.",
+    },
     code: "Code",
     demo: "Demo",
     skillsTitle: "Skills",

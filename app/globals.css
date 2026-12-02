@@ -285,3 +285,8 @@ h2::before { content: "//"; color: var(--accent); font-family: ui-monospace, Men
 .tags li:hover { box-shadow: 0 0 10px var(--glow); }
 .stat strong { text-shadow: 0 0 16px var(--glow); }
 .photo { box-shadow: 0 0 44px var(--glow), 0 20px 60px color-mix(in srgb, var(--accent2) 14%, transparent); }
+
+.cv-col { display: grid; gap: 1.2rem; align-content: start; }
+.club { display: grid; gap: 0.1rem; margin: 0 0 0.7rem; }
+.club strong { color: var(--text); font-weight: 600; }
+.club .period { color: var(--accent2); font-family: ui-monospace, Menlo, monospace; font-size: 0.85rem; }

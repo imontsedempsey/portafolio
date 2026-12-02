@@ -130,7 +130,7 @@ export const projects: {
     id: "precios",
     categories: ["ai"],
     tags: ["Python", "Machine learning", "Estadística"],
-    github: "https://github.com/imontsedempsey/prediccion-precios-vivienda-chile",
+    github: "https://github.com/imontsedempsey/prediccion-precios-viviendas-chile",
     demo: "",
     i18n: {
       es: {
